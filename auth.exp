@@ -1,0 +1,10 @@
+#!/usr/bin/expect -f
+
+set timeout 300
+spawn gh auth login -w -p https -h github.com
+
+expect "Authenticate Git with your GitHub credentials" {
+    send "Y\r"
+}
+
+expect eof
